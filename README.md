@@ -8,7 +8,7 @@
 
 <a href="https://github.com/Kavee-ginty/Memora"><img src="assets/memora.svg" width="49%" alt="Memora — A spaced-repetition learning app for Sri Lankan A/L Physics students. Dart · 12 languages"></a>    <a href="https://github.com/Dimanya-Perera/Nexus_KindBite"><img src="assets/kindbite.svg" width="49%" alt="Nexus_KindBite — Connects food donors, volunteers and recipients in Colombo. TypeScript · 3 languages"></a>
 
-<img src="assets/nailartist.svg" width="49%" alt="NailArtist — Visualize custom nail art on your own hands before ever applying polish or booking a salon appointment. Private repository.">    <a href="https://github.com/Tenzrr/Elora"><img src="assets/elora.svg" width="49%" alt="Elora — A gamified platform for smart crop quality assessment and farm intelligence. Dart · 4 languages"></a>
+<picture><img src="assets/nailartist.svg" width="49%" alt="NailArtist — Visualize custom nail art on your own hands before ever applying polish or booking a salon appointment. Private repository."></picture>    <a href="https://github.com/Tenzrr/Elora"><img src="assets/elora.svg" width="49%" alt="Elora — A gamified platform for smart crop quality assessment and farm intelligence. Dart · 4 languages"></a>
 
 <a href="https://github.com/B24-Techno-Titans/Unimate"><img src="assets/unimate.svg" width="49%" alt="UniMate — A Raspberry Pi-powered bunny robot that keeps you company while you study, monitors room conditions, and controls lights and fans. Python · 5 languages"></a>    <a href="https://github.com/Senuka-Deneth/knurdz-marketplace"><img src="assets/knurdz.svg" width="49%" alt="Knurdz-marketplace — A marketplace where buyers shop and sellers manage stock and orders. TypeScript · 5 languages"></a>
 
