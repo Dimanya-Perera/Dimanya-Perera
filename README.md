@@ -16,4 +16,4 @@
 
 <img src="assets/gold/history.svg" width="100%" alt="Contribution history">
 
-<img src="assets/gold/activity.svg" width="100%" alt="GitHub contribution calendar through 2026-12-30">
+<img src="assets/gold/activity.svg" width="100%" alt="GitHub contribution calendar through 2026-12-31">
